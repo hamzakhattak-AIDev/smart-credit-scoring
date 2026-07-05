@@ -2,21 +2,6 @@
 
 > A Machine Learning-based system for intelligent loan approval prediction, credit scoring, risk classification, and personalized financial recommendations.
 
-**SZABIST Islamabad | Department of Robotics & Artificial Intelligence | BS(AI)-5A**  
-**Course:** Machine Learning | **Instructor:** Mr. Annas Khalid Khan
-
----
-
-## 👥 Group Members
-
-| Name | Registration No. | Module Responsible |
-|---|---|---|
-| Muhammad Hamza | 23108311 | Core ML Engine (`models/credit_model.py`) |
-| Awais Hamayoun | 23108397 | Data Processing & Feature Engineering (`data/preprocessor.py`) |
-| Mahnoor Qasim | 23108308 | Utilities & Recommendation Engine (`utils/helpers.py`) |
-| Eshal Fatima | 23108399 | CLI Interface & Display (`ui/interface.py`) |
-| Amna Aslam | 23108201 | Testing, Evaluation & Visualization (`tests/evaluation_report.py`) |
-
 ---
 
 ## 📌 Project Overview
